@@ -4653,6 +4653,19 @@
         "tslib": "^2.3.0",
       },
     },
+    "packages/pieces/community/icypeas": {
+      "name": "@activepieces/piece-icypeas",
+      "version": "0.0.1",
+      "dependencies": {
+        "@activepieces/core-piece-types": "workspace:*",
+        "@activepieces/core-utils": "workspace:*",
+        "@activepieces/pieces-common": "workspace:*",
+        "@activepieces/pieces-framework": "workspace:*",
+      },
+      "devDependencies": {
+        "tslib": "^2.3.0",
+      },
+    },
     "packages/pieces/community/iloveapi": {
       "name": "@activepieces/piece-iloveapi",
       "version": "0.1.2",
@@ -12287,6 +12300,8 @@
     "@activepieces/piece-hystruct": ["@activepieces/piece-hystruct@workspace:packages/pieces/community/hystruct"],
 
     "@activepieces/piece-ibm-cognose": ["@activepieces/piece-ibm-cognose@workspace:packages/pieces/community/ibm-cognose"],
+
+    "@activepieces/piece-icypeas": ["@activepieces/piece-icypeas@workspace:packages/pieces/community/icypeas"],
 
     "@activepieces/piece-iloveapi": ["@activepieces/piece-iloveapi@workspace:packages/pieces/community/iloveapi"],
 
